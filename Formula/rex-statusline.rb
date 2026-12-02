@@ -1,29 +1,29 @@
 class RexStatusline < Formula
   desc "Status line for Rex, rendered with Oh My Posh"
   homepage "https://github.com/kenbanks-peng/rex-statusline"
-  version "1.0.4"
+  version "1.0.6"
 
   depends_on "oh-my-posh"
 
   on_macos do
     on_arm do
       url "https://github.com/kenbanks-peng/rex-statusline/releases/download/v#{version}/rex-statusline-darwin-arm64.tar.gz"
-      sha256 "e870d2cebc5335de48bb3236e7ec5a40cfb9201af0e1baad64d72c2930298dcc"
+      sha256 "56d426a335213f8cf43226af9d72d5ded9e585a3f919e72ce54963a89e707d60"
     end
     on_intel do
       url "https://github.com/kenbanks-peng/rex-statusline/releases/download/v#{version}/rex-statusline-darwin-amd64.tar.gz"
-      sha256 "4cec563f63e8f363372b97474b2772a5bc9dc1562ad89c60d65513a3a659851a"
+      sha256 "6be44e7001ca59f85610db7fb879d7d59cfc01f842c8e311e45fb395d52d3df5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kenbanks-peng/rex-statusline/releases/download/v#{version}/rex-statusline-linux-arm64.tar.gz"
-      sha256 "70de58f651c4b700e443bc57de2df55b1524393268c016f740f5a8964cacd7a2"
+      sha256 "a0eccbae7b546b5a175bfc8a6f8777f6860cee7ad1db0294e7b7137a7d6f7ea4"
     end
     on_intel do
       url "https://github.com/kenbanks-peng/rex-statusline/releases/download/v#{version}/rex-statusline-linux-amd64.tar.gz"
-      sha256 "ef160b89a812bf5c4a1d7ad84733721c7a54f9176202048574cc2d627d38caf1"
+      sha256 "395853fa029e398c087891190678e1b51b6ddb59aec6b5c233ca12f6f90ca65f"
     end
   end
 
