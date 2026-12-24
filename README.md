@@ -1,6 +1,6 @@
 # Custom Homebrew Tap
 
-Homebrew packages for rex-statusline and Monaspace variable fonts.
+Homebrew packages for rex-statusline, Monaspace variable fonts and MarkText.
 
 ## Install
 
@@ -8,7 +8,11 @@ Homebrew packages for rex-statusline and Monaspace variable fonts.
 brew tap kenbanks-peng/tap
 brew install rex-statusline
 brew install --cask font-monaspace-variable
+brew install --cask kenbanks-peng/tap/mark-text
 ```
+
+MarkText is not notarized by Apple. The cask removes its quarantine flag, which
+bypasses Gatekeeper. A daily workflow updates the cask to the latest stable release.
 
 rex-statusline installs prebuilt GitHub release binaries for macOS and Linux
 (ARM64 or x86-64), with Oh My Posh as a dependency.
@@ -33,4 +37,5 @@ Stop status lines before uninstalling:
 rex-statusline remove
 brew uninstall rex-statusline
 brew uninstall --cask font-monaspace-variable
+brew uninstall --cask mark-text
 ```
