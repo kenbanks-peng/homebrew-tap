@@ -1,6 +1,6 @@
 # Custom Homebrew Tap
 
-Homebrew packages for rex-statusline and Monaspace variable fonts.
+Homebrew packages for rex-statusline, Monaspace variable fonts, and Freefall.
 
 ## Install
 
@@ -8,6 +8,7 @@ Homebrew packages for rex-statusline and Monaspace variable fonts.
 brew tap kenbanks-peng/tap
 brew install rex-statusline
 brew install --cask font-monaspace-variable
+brew install --cask freefall  # Apple silicon, macOS 14+
 ```
 
 rex-statusline installs prebuilt GitHub release binaries for macOS and Linux
@@ -33,4 +34,5 @@ Stop status lines before uninstalling:
 rex-statusline remove
 brew uninstall rex-statusline
 brew uninstall --cask font-monaspace-variable
+brew uninstall --cask freefall
 ```

@@ -1,0 +1,32 @@
+cask "freefall" do
+  version "0.3.1"
+  sha256 "2a06e585ae008d4760aad13baaf2b00f8c6871f3638c760d948e097cd144095c"
+
+  url "https://github.com/walidboulanouar/freefall/releases/download/v#{version}/Freefall-macOS.dmg"
+  name "Freefall"
+  desc "Open-source voice and screen agent that clicks and types in your apps"
+  homepage "https://freefall.run/"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  depends_on arch: :arm64
+  depends_on macos: :sonoma
+
+  app "Freefall.app"
+
+  zap trash: [
+    "~/.config/freefall",
+    "~/.freefall",
+    "~/Library/Application Support/Freefall",
+    "~/Library/Logs/Freefall",
+    "~/Library/Preferences/ai.freefall.app.plist",
+  ]
+
+  caveats <<~EOS
+    Freefall is not notarized yet. The first time you open it, macOS blocks it:
+    open System Settings > Privacy & Security and click Open Anyway.
+  EOS
+end
